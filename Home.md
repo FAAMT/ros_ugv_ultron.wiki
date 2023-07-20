@@ -1,6 +1,7 @@
-# Project Name: ROS UGV ULTRON
+# ROS UGV ULTRON
 **Project Description:** This repository focuses on documenting a ROS-based UGV system that I developed. The system utilizes a Raspberry Pi (3B+) along with a camera, lidar, and motors to provide basic functionality. The Raspberry Pi runs Ubuntu 16.04 LTS with ROS Kinetic pre-installed via an image from [Ubiquity Robotics](https://learn.ubiquityrobotics.com/kinetic_pi_image_downloads). Follow their documentation to understand more about uploading the image to the Raspberry Pi. The workstation also runs Ubuntu 16.04 LTS with ROS Kinetic, which can be setup following this [documentation](https://learn.ubiquityrobotics.com/noetic_quick_start_workstation). 
 
+# Features
 To understand the purpose of this project, it is imperative to delve into the intended functionalities of the robot. The feature table serves as a guiding framework, precisely delineating the sub-goals of ULTRON. </br>
 
 | Feature | Description| Package(s) | Status |
@@ -12,6 +13,7 @@ To understand the purpose of this project, it is imperative to delve into the in
 | Person Detection | Workstation can observe the robot detecting the "location of the person" as an object and marking the area in which the person is located. | [opencv](https://github.com/tizianofiorenzani/ros_tutorials/tree/master/opencv) (git) & [rqt_image_view](https://github.com/ros-visualization/rqt_image_view) (git) | :soon: |
 | Path Planning | Workstation provides a destination, and the robot finds the shortest and most obstacle-free path from the start to goal state. | [N/A]() |  :soon: |
 
+# Materials
 It is important to note that while I have developed certain components of the software, not all of it is my intellectual property. I am committed to diligently documenting all sources and attributing them appropriately. Here is a quick overview of the list of main electrical and mechanical components used to create ULTRON: </br>
 | Electrical Components | Price | Image |
 | ------------- |------|:-------------:|
