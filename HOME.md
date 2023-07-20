@@ -17,7 +17,7 @@ To understand the purpose of this project, it is imperative to delve into the in
 It is important to note that while I have developed certain components of the software, not all of it is my intellectual property. I am committed to diligently documenting all sources and attributing them appropriately. Here is a quick overview of the list of main electrical and mechanical components used to create ULTRON: </br>
 | Electrical Components | Price | Image |
 | ------------- |------|:-------------:|
-| [64GB Micro SD Card]()| $5 | <img src="https://github.com/FAAMT/ros_ugv_ultron/assets/82693292/18a69191-a289-49ab-9780-1137ee707e0e" width=25%/>
+| [64GB Micro SD Card x1]()| $5 | <img src="https://github.com/FAAMT/ros_ugv_ultron/assets/82693292/18a69191-a289-49ab-9780-1137ee707e0e" width=25%/>
 | [Raspberry Pi 3 Model B+ x1](https://www.raspberrypi.com/products/raspberry-pi-3-model-b-plus/) |$35|<img src="https://github.com/FAAMT/ros_ugv_ultron/assets/82693292/54c797bd-4644-40fe-b0b6-983cc0bacbdb" width=25%>
 | [Arduino Mega 2560 REV3  x1](https://www.amazon.com/gp/product/B0046AMGW0/ref=ppx_yo_dt_b_search_asin_title?ie=UTF8&psc=1) | $36 | <img src="https://github.com/FAAMT/ros_ugv_ultron/assets/82693292/290dfb20-7bd6-4ea9-9b5b-6bf97e16efaf" width=25%>
 | [YDLIDAR X2L x1](https://www.amazon.com/gp/product/B07YC78WDK/ref=ppx_yo_dt_b_search_asin_title?ie=UTF8&psc=1) |$70 | <img src="https://github.com/FAAMT/ros_ugv_ultron/assets/82693292/096fa4ea-df55-4667-9f46-0b46fdb4e574" width=25%>
