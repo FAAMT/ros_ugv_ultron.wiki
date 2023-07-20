@@ -36,13 +36,3 @@ It is important to note that while I have developed certain components of the so
 </br>ULTRON's chassis frame was designed using Autodesk Fusion 360; here is a rendered representation.
   </br><img src="https://github.com/FAAMT/ros_ugv_ultron/assets/82693292/c452e5b1-3dc1-4a57-9dc6-c04bfd5d3baf"  width=100%>
 </div>
-
-<div align="center">
-  &nbsp;&nbsp;&nbsp; DEMO: ULTRON-001
-  <br/>** Note: The video is sped up 300% for the sake of brevity. **
-  <video src='https://github.com/FAAMT/ros_ugv_ultron/assets/82693292/f8ab93bb-312f-4d7d-95b2-b4253dbb8a0b'> 
-  </video>
-</div>
-<br />
-
-## [Project Instructions](https://github.com/FAAMT/ros_ugv_ultron/wiki)
