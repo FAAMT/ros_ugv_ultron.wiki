@@ -1,5 +1,5 @@
-# ROS UGV ULTRON
-**Project Description:** This repository focuses on documenting a ROS-based UGV system that I developed. The system utilizes a Raspberry Pi (3B+) along with a camera, lidar, and motors to provide basic functionality. The Raspberry Pi runs Ubuntu 16.04 LTS with ROS Kinetic pre-installed via an image from [Ubiquity Robotics](https://learn.ubiquityrobotics.com/kinetic_pi_image_downloads). Follow their documentation to understand more about uploading the image to the Raspberry Pi. The workstation also runs Ubuntu 16.04 LTS with ROS Kinetic, which can be setup following this [documentation](https://learn.ubiquityrobotics.com/noetic_quick_start_workstation). 
+# Rationale
+This repository focuses on documenting a ROS-based UGV system that I developed. The system utilizes a Raspberry Pi (3B+) along with a camera, lidar, and motors to provide basic functionality. The Raspberry Pi runs Ubuntu 16.04 LTS with ROS Kinetic pre-installed via an image from [Ubiquity Robotics](https://learn.ubiquityrobotics.com/kinetic_pi_image_downloads). Follow their documentation to understand more about uploading the image to the Raspberry Pi. The workstation also runs Ubuntu 16.04 LTS with ROS Kinetic, which can be setup following this [documentation](https://learn.ubiquityrobotics.com/noetic_quick_start_workstation). 
 
 # Features
 To understand the purpose of this project, it is imperative to delve into the intended functionalities of the robot. The feature table serves as a guiding framework, precisely delineating the sub-goals of ULTRON. </br>
@@ -31,7 +31,11 @@ It is important to note that while I have developed certain components of the so
 | [M4 x 60 mm F Hexconnector x6](https://www.amazon.com/gp/product/B0177VG4Q8/ref=ppx_yo_dt_b_search_asin_title?ie=UTF8&psc=1) | ~$10 | <img src="https://github.com/FAAMT/ros_ugv_ultron/assets/82693292/0048b11f-3ea0-4f5e-88db-705853951bf2" width=25%> |
 | **Total Cost:** | $291 |  Note: some prices are based on wholesale price |
 
-<div align="center">
-</br>ULTRON's chassis frame was designed using Autodesk Fusion 360; here is a rendered representation.
-  </br><img src="https://github.com/FAAMT/ros_ugv_ultron/assets/82693292/c452e5b1-3dc1-4a57-9dc6-c04bfd5d3baf"  width=100%>
+# 3D Model
+<div class = "outside-container" align="center">
+         <a class = "overlay" href = "#div"></a>
+         <div class = "text-box">
+            ULTRON's chassis frame was designed using Autodesk Fusion 360; here is a rendered representation. For more information on how to get started with a similar robot chassis design, refer to the <a href = "https://github.com/FAAMT/ros_ugv_ultron/wiki/1.-Building-A-Mechanical-Chassis">first page of the wiki</a>.
+         </div>
+<img src="https://github.com/FAAMT/ros_ugv_ultron/assets/82693292/460a2397-7891-4ad5-8d11-0cc97fe45b1e"  width=100%>
 </div>
