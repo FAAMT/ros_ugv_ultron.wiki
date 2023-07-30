@@ -7,7 +7,7 @@ To understand the purpose of this project, it is imperative to delve into the in
 | Feature | Description| Package(s) | Status |
 | --------|------------|---------|--------|
 | Teleoperation | Workstation has control over the robot remotely. | [exmachina](https://github.com/FAAMT/ros_ugv_ultron/tree/dev_branch_0/mypc_ws/src/exmachina) (dev) & [rosserial](https://github.com/ros-drivers/rosserial) (git)  | :white_check_mark: |
-| Vision | Workstation has the ability to see visual feedback from the robot remotely.| [raspicam_node](https://github.com/UbiquityRobotics/raspicam_node) (git) (git) & [rqt_image_view](https://github.com/ros-visualization/rqt_image_view) (git) |  :white_check_mark: |
+| Vision | Workstation has the ability to see visual feedback from the robot remotely.| [raspicam_node](https://github.com/UbiquityRobotics/raspicam_node) (git) & [rqt_image_view](https://github.com/ros-visualization/rqt_image_view) (git) |  :white_check_mark: |
 | LiDar | Workstation has the ability to detect a surface with a laser and measure the time for the reflected light to return to the receiver. | [ydlidar](https://www.ydlidar.com/service_support/download.html) (web) | :white_check_mark: |
 | Map Making | Workstations can use the robot to build a map and localize at the same time. | [hector_slam](https://github.com/UbiquityRobotics/raspicam_node) (git)|  :white_check_mark: |
 | Person Detection | Workstation can observe the robot detecting the "location of the person" as an object and marking the area in which the person is located. | [opencv](https://github.com/tizianofiorenzani/ros_tutorials/tree/master/opencv) (git) & [rqt_image_view](https://github.com/ros-visualization/rqt_image_view) (git) | :soon: |
