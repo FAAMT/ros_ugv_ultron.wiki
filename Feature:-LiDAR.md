@@ -10,7 +10,7 @@ For LiDAR-based perception, we utilize two essential ROS packages: [ydlidar](htt
 ***Node Information:*** <br/>
 The `ydlidar` package is a ROS driver specifically designed to interface with the YDLIDAR series of LiDAR sensors, including models like YDLIDAR X2L. The package provides the necessary functionality to access distance measurements from the LiDAR sensor.
 
-Discover more about the YDLIDAR sensor by visiting their official website: [ydlidar.com](https://www.ydlidar.com/service_support/download.html).
+Discover more about the YDLIDAR sensor by visiting their official website: [ydlidar](https://www.ydlidar.com/service_support/download.html).
 
 <div align=center>
 <img src="https://github.com/FAAMT/ros_ugv_ultron/assets/82693292/2983ed65-221a-42ac-803d-a0d4757acd6b" height="800" width=800 align="center">
@@ -31,13 +31,16 @@ For more information and usage examples, check out the official rviz [wiki](http
 </div>
 
 # Unified Robot Description Format (URDF) with `rviz` Package
- RDF (Unified Robot Description Format) is an XML-based file format in ROS used to describe a robot's kinematic and visual properties. It enables standardized representation for visualization, simulation, and control in ROS-based robotics.
+ URDF (Unified Robot Description Format) is an XML-based file format in ROS used to describe a robot's kinematic and visual properties. It enables standardized representation for visualization, simulation, and control in ROS-based robotics.
 
 For more information and usage examples, check out the official URDF [wiki](http://wiki.ros.org/urdf).
 
 <div align=center>
 <img src="https://github.com/FAAMT/ros_ugv_ultron/assets/82693292/68b45c6a-f727-4790-8ecc-7484e05fc8fd" height="600" width=800 align="center">
 </div>
+<br/>
+
+The relevant source file for this phase of the project is the [mypc_ws_/src/ultron_desc/urdf/ultron.urdf](https://github.com/FAAMT/ros_ugv_ultron/blob/main/mypc_ws/src/ultron_desc/urdf/ultron.urdf) (XML).
 
 Let's break down the URDF code for the robot step by step using code block sections:
 
@@ -46,15 +49,6 @@ Let's break down the URDF code for the robot step by step using code block secti
 <robot name="ultron">
 ```
 This is the starting of the URDF file for the robot named "ultron".
-
-```xml
-<gazebo reference="chassis_top">
-  <material>Gazebo/Blue</material>
-</gazebo>
-```
-
-This block assigns the "Gazebo/Blue" material to the "chassis_top" link for visualization in Gazebo.
-
 
 ```xml
 <material name="white">
@@ -74,7 +68,27 @@ Here, three materials are defined: "white," "gold," and "black," each with an RG
 ```xml
 <link name='chassis_top'>
   <pose>0 0 0.1 0 0 0</pose>
-  <!-- Inertial and Collision components for the link -->
+  
+  <inertial>
+    <mass value="1.0"/>
+    <origin xyz="0.0 0 0" rpy="0 0 0"/>
+    <inertia ixx="0" ixy="0" ixz="0" iyy="0" iyz="0" izz="0"/>
+  </inertial>
+  
+  <collision name='chassis_collision'>
+    <origin xyz="0 0 0.125" rpy="0 0 0"/>
+    <geometry>
+      <cylinder length="0.025" radius="0.15"/>
+    </geometry>
+  </collision>
+  
+  <visual name='chassis_visual'>
+    <origin xyz="0 0 0.125" rpy="0 0 0"/>
+    <geometry>
+      <cylinder length="0.025" radius="0.15"/>
+    </geometry>
+    <material name="white"/>
+  </visual>
 </link>
 ```
 The "chassis_top" link is defined with its pose and other components like inertial and collision models.
@@ -90,22 +104,53 @@ This joint, "joint_chassis_top_bottom," connects the "chassis_top" and "chassis_
 
 ```xml
 <link name="wheels_back_left">
-  <!-- Pose, Inertial, Collision, and Visual components for the link -->
+  <pose>0 0 0.1 0 0 0</pose>
+  
+  <inertial>
+    <mass value="0.5"/>
+    <origin xyz="0.0 0 0" rpy="0 0 0"/>
+    <inertia ixx="0" ixy="0" ixz="0" iyy="0" iyz="0" izz="0"/>
+  </inertial>
+  
+  <collision name='left_wheel_collision'>
+    <origin xyz="0 0 0" rpy="0 1.57075 1.57075"/>
+    <geometry>
+      <cylinder length="0.025" radius="0.05"/>
+    </geometry>
+  </collision>
+  
+  <visual name='left_wheel_visual'>
+    <origin xyz="0 0 0" rpy="0 1.57075 1.57075"/>
+    <geometry>
+      <cylinder length="0.025" radius="0.05"/>
+    </geometry>
+    <material name="black"/>
+  </visual>
 </link>
 
 <joint name="joint_chassis_wheels_back_left" type="continuous">
-  <!-- Origin, Axis, and Limit components for the joint -->
+  <origin xyz="-0.075 0.15 0" rpy="0 0 0"/>
+  <parent link="chassis_top"/>
+  <child link="wheels_back_left"/>
+  <axis xyz="0.0 1.0 0.0"/>
+  <limit lower="0.0" upper="0.0" effort="50.0" velocity="0.5"/>
 </joint>
 ```
 Similarly, links and joints for the other wheels are defined in the URDF.
 
 ```xml
 <joint name="joint_chassis_top_head" type="fixed">
-  <!-- Origin, Parent, and Child components for the joint -->
+  <origin xyz="0 0 0" rpy="0 0 0"/>
+  <parent link="chassis_top"/>
+  <child link="head"/>
 </joint>
 
 <link name="head">
-  <!-- Pose, Inertial, Collision, and Visual components for the link -->
-</link>
+  <pose>0 0 0.1 0 0 0</pose>
+  
+  <inertial>
+    <mass value="0.5"/>
+    <origin xyz="0.0 0 0" rpy="0
+
 ```
 These are the main components of the URDF code for the robot "ultron." They define the robot's chassis, wheels, and head, along with their connections using joints. The URDF file describes the robot's geometry, inertial properties, and visual appearance, making it an essential file for robot simulation and visualization in ROS.
