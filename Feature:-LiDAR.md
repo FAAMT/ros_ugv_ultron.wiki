@@ -2,7 +2,7 @@ The LiDAR feature enables a robot or autonomous system to perceive and interpret
 
 For LiDAR-based perception, we utilize two essential ROS packages: [ydlidar](https://github.com/YDLIDAR/ydlidar_ros) (git) for interfacing with the YDLIDAR sensor series, and [rviz](http://wiki.ros.org/rviz) (git) for 3D visualization of the laser scan data. Together, these packages empower the robot to gain valuable insights into its surroundings, supporting tasks like SLAM, obstacle detection, and navigation.
 
-# Interfacing with the YDLiDAR X2L using the `ydlidar Package
+# Interfacing with the YDLiDAR X2L using the `ydlidar` Package
 
 ***Package Name:*** `ydlidar` <br/>
 ***Install Instructions:*** Download zip file from [ydlidar](https://www.ydlidar.com/service_support/download.html) official website. Extract in the `/src` folder of your workspace, then build.  <br/>
